@@ -1,0 +1,11 @@
+{
+  "actor_id": "technician_099",
+  "height_m": 1.93,
+  "weight_kg": 115.0,
+  "age_years": 48,
+  "gender": 0.08,
+  "muscle": 0.78,
+  "skin_tone": "deep_brown",
+  "outfit": "heavy_technician",
+  "target_simulator": "isaac_sim"
+}

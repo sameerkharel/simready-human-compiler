@@ -1,0 +1,11 @@
+{
+  "actor_id": "researcher_001",
+  "height_m": 1.58,
+  "weight_kg": 52.0,
+  "age_years": 26,
+  "gender": 0.9,
+  "muscle": 0.4,
+  "skin_tone": "light_warm",
+  "outfit": "lab_researcher",
+  "target_simulator": "isaac_sim"
+}

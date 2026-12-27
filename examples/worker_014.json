@@ -1,0 +1,11 @@
+{
+  "actor_id": "worker_014",
+  "height_m": 1.82,
+  "weight_kg": 86.0,
+  "age_years": 34,
+  "gender": 0.12,
+  "muscle": 0.65,
+  "skin_tone": "medium_warm",
+  "outfit": "warehouse_worker_hi_vis",
+  "target_simulator": "isaac_sim"
+}
