@@ -1,10 +1,10 @@
 # SimReady Human Compiler (`simready-human-compiler`)
 
-[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
-[![OpenUSD .usdz](https://img.shields.io/badge/OpenUSD-26.11_USDZ-2ea44f.svg)](https://huggingface.co/datasets/sameerkharel/SimReady-Humans-OpenUSD)
-[![NVIDIA SOMA 78-Bone](https://img.shields.io/badge/Skeleton-NVIDIA_SOMA_78--Bone-76b900.svg)](https://github.com/NVlabs/SOMA-X)
-[![CPU Speed](https://img.shields.io/badge/CPU_Compile-1.2s_per_Human-f97316.svg)](#measured-cpu-benchmarks)
-[![MCP Ready](https://img.shields.io/badge/MCP-Agent_Ready-7c3aed.svg)](#mcp-server-integration-gpt--claude--cursor--isaac-sim)
+[![License: Apache 2.0](assets/badges/license.svg)](LICENSE)
+[![OpenUSD: 26.11 USDZ](assets/badges/openusd.svg)](https://huggingface.co/datasets/sameerkharel/SimReady-Humans-OpenUSD)
+[![Skeleton: NVIDIA SOMA 78-Bone](assets/badges/soma.svg)](https://github.com/NVlabs/SOMA-X)
+[![CPU Compile: 1.2s per Human](assets/badges/cpu.svg)](#measured-cpu-benchmarks)
+[![MCP: Agent Ready](assets/badges/mcp.svg)](#mcp-server-integration-gpt--claude--cursor--isaac-sim)
 
 **One Universal Apache-2.0 Human Frame. Infinite Physics-Valid, SimReady OpenUSD (`.usdz`) Humans in ~1.2 Seconds on CPU.**
 
