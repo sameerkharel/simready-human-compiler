@@ -23,3 +23,6 @@ mcp = ["mcp>=1.2.0"]
 
 [project.scripts]
 simready-human = "simready_human.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["simready_human*"]

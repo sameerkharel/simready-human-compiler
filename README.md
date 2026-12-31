@@ -147,13 +147,14 @@ Exposed MCP tools:
 
 ---
 
-## Unified 3-Layer Physical AI & 3D Stack
+## Unified Zero-Loop Physical AI & Agentic 3D Stack
 
 | Layer | Open-Source Project | Role in the Zero-Loop 3D & Physical AI Stack |
 | :--- | :--- | :--- |
-| **Layer 1 (Actor Compiler)** | [**`simready-human-compiler`**](https://github.com/sameerkharel/simready-human-compiler) ([`.usdz` Cast](https://huggingface.co/datasets/sameerkharel/SimReady-Humans-OpenUSD)) | Compiles `{height, weight, age, outfit}` -> **SimReady OpenUSD (`.usdz`)** human in `1.2s` on CPU |
-| **Layer 2 (Interaction & Motion)** | [**`WorldProxy-Relational-GSPO`**](https://huggingface.co/sameerkharel/WorldProxy-Relational-3B-GSPO) + [**`CharCore-2B-GSPO`**](https://huggingface.co/sameerkharel/CharCore-2B-GSPO) | Turns Director prompts & ~25-token Ripple Swaps into coupled Human-Object-Scene physics & cloth dynamics |
-| **Layer 3 (Visual & Physics QA)** | [**`3D-RepairCritic` (`0.8B / 2B / 4B` + `v3.0`)**](https://huggingface.co/sameerkharel/3D-RepairCritic-4B-v2.0-GSPO) | Local GGUF Vision-RLVR verifier (`94–100%` F1, `0.0%` false alarms, `2.5k+` downloads!) |
+| **Unified MCP Orchestrator** | [**`zeroloop-3d-mcp` (`v1.0`)**](https://github.com/sameerkharel/zeroloop-3d-mcp) | 4-tool FastMCP server (`-92.4%` Frontier BPE tokens, `12/12` live Blender 5.2 pass, 522+ CC0 Poly Haven assets, `0 VRAM` local AI) |
+| **Layer 1 (Actor Compiler)** | [**`simready-human-compiler`**](https://github.com/sameerkharel/simready-human-compiler) ([`.usdz` Cast](https://huggingface.co/datasets/sameerkharel/SimReady-Humans-OpenUSD)) | Compiles `{height, weight, age, outfit}` → **SimReady OpenUSD (`.usdz`)** human (`SOMA-78`) in `1.2s` on CPU |
+| **Layer 2 (Director & Ripple)** | [**`WorldDirector-3B-v2-GSPO-GGUF`**](https://huggingface.co/sameerkharel/WorldDirector-3B-v2-GSPO-GGUF) *(upgrades `WorldProxy-3B` + `CharCore-2B`)* | Support-Graph DAG, collision-free `Root2D` Kimodo corridors & coupled ripple edits (`100%` CPU ripple pass, `0 VRAM`) |
+| **Layer 3 (Visual & Motion QA)** | [**`3D-RepairCritic-3B-v4.0-OmniMotion-GGUF`**](https://huggingface.co/sameerkharel/3D-RepairCritic-3B-v4.0-OmniMotion-GGUF) + [`0.8B / 2B / 4B`](https://github.com/sameerkharel/3d-repair-critic) | Pure-CPU Vision-RLVR verifier (**`98.0%` CPU Macro-F1, `0.0%` FP, `100%` rigged character bugs**) |
 
 ---
 

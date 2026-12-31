@@ -1,5 +1,5 @@
 """FastMCP server exposing Parametric SimReady OpenUSD Human compilation to AI agents."""
-import json, os
+import contextlib, json, os, sys
 from mcp.server.fastmcp import FastMCP
 from .compiler import SimReadyHumanCompiler, OUTFIT_CATALOG, SKIN_TONES
 from .cli import validate_usdz
@@ -10,7 +10,8 @@ _COMPILER = None
 def _get_compiler():
     global _COMPILER
     if _COMPILER is None:
-        _COMPILER = SimReadyHumanCompiler()
+        with contextlib.redirect_stdout(sys.stderr):
+            _COMPILER = SimReadyHumanCompiler()
     return _COMPILER
 
 @mcp.tool()
@@ -36,7 +37,8 @@ def compile_simready_human(
         "age_years": age_years, "gender": gender, "muscle": muscle,
         "skin_tone": skin_tone, "outfit": outfit, "target_simulator": "isaac_sim",
     }
-    usdz_path, manifest = _get_compiler().compile_to_usdz(spec, out_dir, add_demo_anim=add_demo_anim)
+    with contextlib.redirect_stdout(sys.stderr):
+        usdz_path, manifest = _get_compiler().compile_to_usdz(spec, out_dir, add_demo_anim=add_demo_anim)
     manifest["usdz_abs_path"] = os.path.abspath(usdz_path)
     return json.dumps(manifest, indent=2)
 
